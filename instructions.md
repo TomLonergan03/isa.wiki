@@ -1,7 +1,10 @@
 # Instructions in the [as as yet unnamed] ISA
 An example instruction looks like:
-Hex - A 3 7 2
-Dec - 1010 0011 0111 0010
+
+Hex - 8 3 7 2
+
+Dec - 1000 0011 0111 0010
+
 Shift r7 left 2 bits and store result in r3
 
 ## Opcodes
