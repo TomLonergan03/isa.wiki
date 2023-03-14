@@ -3,6 +3,7 @@
 16 bit wordsize
 16 operations
 16 registers
+Multicycle processor
 Labels marked with label: 
 Comments marked with # comment
 

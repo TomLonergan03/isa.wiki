@@ -1,6 +1,6 @@
 # Registers in an [as yet unnamed] processor
 There are 15 registers accessible to an [as yet unnamed] based processor. 14 are 16 bit registers, and one is a 32 bit register addressable as rHigh and rLow
-
+There is 1 inaccessible register, the instruction register, plus a number of intercyclic registers.
 | Register | Name (if applicable) |             Type              | Preserved | RW perms |                                 Uses                                 |
 | :------: | :------------------: | :---------------------------: | :-------: | :------: | :------------------------------------------------------------------: |
 |    r0    |        rZero         |           Constant            |    Yes    |    R-    |                                                                      |
