@@ -3,6 +3,8 @@
 16 bit wordsize
 16 operations
 16 registers
+Labels marked with label: 
+Comments marked with # comment
 
 ## Instruction types
 There are 5 types of instructions:
