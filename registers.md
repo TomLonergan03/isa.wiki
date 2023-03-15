@@ -16,6 +16,6 @@ There is 1 inaccessible register, the instruction register, plus a number of int
 |   r10    |                      |        General purpose        |    No     |    RW    |                                                                      |
 |   r11    |        rStack        |         Stack pointer         |    Yes    |    RW    |                   Points to last element of stack                    |
 |   r12    |        rFrame        |         Frame pointer         |    Yes    |    RW    |                Points to base of current stack frame                 |
-|   r13    |       rReturn        |        Return address         |    No     |    RW    |                Stores location of last function call                 |
+|   r13    |       rReturn        |        Return address         |    Yes    |    RW    |                Stores location of last function call                 |
 |   r14    |        rHigh         | Hight part of 32 bit register |    No     |    RW    |      Upper 16 bits of result from multiply, quotient for divide      |
 |   r15    |         rLow         |  Low part of 32 bit register  |    No     |    RW    |     Lower 16 bits of result from multiply, remainder for divide      |
