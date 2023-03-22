@@ -6,10 +6,10 @@ There is 1 inaccessible register, the instruction register, plus a number of int
 |    r0    |        rZero         |           Constant            |    Yes    |    R-    |                                                                      |
 |    r1    |         rPC          |        Program counter        |    Yes    |    RW    |                                                                      |
 |    r2    |      rAssembler      |           Reserved            |    Yes    |    --    | Reserved for assembler, available for use if raw bytecode is written |
-|    r3    |                      |        General purpose        |    Yes    |    RW    |       Pass parameter to [syscall](syscall.md), other functions       |
-|    r4    |                      |        General purpose        |    Yes    |    RW    |       Pass parameter to [syscall](syscall.md), other functions       |
-|    r5    |                      |        General purpose        |    Yes    |    RW    |       Pass parameter to [syscall](syscall.md), other functions       |
-|    r6    |                      |        General purpose        |    Yes    |    RW    |       Pass parameter to [syscall](syscall.md), other functions       |
+|    r3    |                      |        General purpose        |    Yes    |    RW    |        Pass parameter to [syscall](syscall), other functions         |
+|    r4    |                      |        General purpose        |    Yes    |    RW    |        Pass parameter to [syscall](syscall), other functions         |
+|    r5    |                      |        General purpose        |    Yes    |    RW    |        Pass parameter to [syscall](syscall), other functions         |
+|    r6    |                      |        General purpose        |    Yes    |    RW    |        Pass parameter to [syscall](syscall), other functions         |
 |    r7    |                      |        General purpose        |    No     |    RW    |                                                                      |
 |    r8    |                      |        General purpose        |    No     |    RW    |                                                                      |
 |    r9    |                      |        General purpose        |    No     |    RW    |                                                                      |

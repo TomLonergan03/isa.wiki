@@ -17,7 +17,7 @@ There are 5 types of instructions:
 - Memory instructions
 - Special
 
-### [Instruction format](instructions.md)
+### [Instruction format](instructions)
 |   Type   | 4 bits |        4 bits        |       4 bits        |        4 bits        |
 | :------: | :----: | :------------------: | :-----------------: | :------------------: |
 | Register | Opcode | Destination register |  Source register 1  |  Source Register 2   |

@@ -71,7 +71,7 @@ Instruction in form:
 | Opcode | Suboperation | Padding | Padding |
 | :----: | :----------: | :-----: | :-----: |
 
-See: [syscalls](syscall.md)
+See: [syscalls](syscall)
 
 ### Suboperations
 | Subopcode |         Instruction         |
