@@ -1,10 +1,12 @@
 # Overview of [as yet unnamed] ISA
 ## Basics
-16 bit wordsize
-16 operations
-16 registers
-Multicycle processor
+- Multicycle processor
+- 16 bit wordsize
+- 16 operations
+- 16 registers
+
 Labels marked with label: 
+
 Comments marked with # comment
 
 ## Instruction types

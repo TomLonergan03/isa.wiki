@@ -48,8 +48,8 @@ Instruction in form:
 
 ## Set instructions
 Instruction in form:
-| Opcode | Destination register (d) | 16 bits value (v) |
-| :----: | :----------------------: | :---------------: |
+| Opcode | Destination register (d) | 8 bits value (v) |
+| :----: | :----------------------: | :--------------: |
 
 | Opcode | Instruction |         Operation          | Notes |
 | :----: | :---------: | :------------------------: | :---: |
@@ -61,10 +61,10 @@ Instruction in form:
 | Opcode | Target register (t) | Address register (addr) | Offset value (off) |
 | :----: | :-----------------: | :---------------------: | :----------------: |
 
-| Opcode | Instruction |        Operation        |                       Notes                        |
-| :----: | :---------: | :---------------------: | :------------------------------------------------: |
-|   D    |  LoadWord   | Loads addr + off into t | Addresses in bytes, address must be 2 byte aligned |
-|   E    |  SaveWord   | Saves t into addr + off | Addresses in bytes, address must be 2 byte aligned |
+| Opcode | Instruction |        Operation        |       Notes        |
+| :----: | :---------: | :---------------------: | :----------------: |
+|   D    |  LoadWord   | Loads addr + off into t | Addresses in words |
+|   E    |  SaveWord   | Saves t into addr + off | Addresses in words |
 
 ## Special instructions
 Instruction in form:
