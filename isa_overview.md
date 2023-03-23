@@ -15,7 +15,7 @@ There are 5 types of instructions:
 - Set instructions
 - Shift instructions
 - Memory instructions
-- Special
+- Special instructions
 
 ### [Instruction format](instructions)
 |   Type   | 4 bits |        4 bits        |       4 bits        |        4 bits        |
@@ -34,5 +34,5 @@ Take an 8 bit value and sets target register to that value
 ### Memory instructions
 Loads/stores a value into/out of target register from/to memory address equal to address register + offset bytes
 
-### Special
-Syscalls, blanks non-preserved registers, and others
+### Special instructions
+[Syscalls](syscall), [io ops](io), and others. Arguments given as defined in relevant pages
