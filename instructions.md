@@ -78,4 +78,5 @@ See: [syscalls](syscall)
 | :-------: | :-------------------------: |
 |     0     |         OS syscall          |
 |     1     | Clear unpreserved registers |
+|     2     |     Terminate processor     |
 TBC
