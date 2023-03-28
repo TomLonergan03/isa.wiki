@@ -74,9 +74,8 @@ Instruction in form:
 See: [syscalls](syscall)
 
 ### Suboperations
-| Subopcode |         Instruction         |
-| :-------: | :-------------------------: |
-|     0     |         OS syscall          |
-|     1     | Clear unpreserved registers |
-|     2     |     Terminate processor     |
+| Subopcode |     Instruction     |
+| :-------: | :-----------------: |
+|     0     |     OS syscall      |
+|     1     | Terminate processor |
 TBC
