@@ -3,7 +3,7 @@ An example instruction looks like:
 
 Hex - 8 3 7 2
 
-Dec - 1000 0011 0111 0010
+Bin - 1000 0011 0111 0010
 
 Shift r7 left 2 bits and store result in r3
 
@@ -25,7 +25,7 @@ Shift r7 left 2 bits and store result in r3
 |   C    |       SetUpper       |
 |   D    |       LoadWord       |
 |   E    |       SaveWord       |
-|   F    |       Syscall        |
+|   F    |       Special        |
 
 ## Register instructions
 Instruction in form:
