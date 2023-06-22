@@ -69,11 +69,11 @@ Instruction in form:
 | Opcode | Value1 | Value2 | Value3 |
 | :----: | :----: | :----: | :----: |
 
-| Opcode | Instruction |                  Operation                  | Notes |
-| :----: | :---------: | :-----------------------------------------: | :---: |
-|   D    |   SetPcIf   | rPC set to value1 if r(value2) == r(value3) |       |
-|   E    | SetPcIfNot  | rPC set to value1 if r(value2) != r(value3) |       |
-|   F    |  SetUpper   |         Upper 8 bits of d set to v          |       |
+| Opcode | Instruction |                  Operation                  |                      Notes                      |
+| :----: | :---------: | :-----------------------------------------: | :---------------------------------------------: |
+|   D    |   SetPcIf   | rPC set to value1 if r(value2) == r(value3) |                                                 |
+|   E    | SetPcIfNot  | rPC set to value1 if r(value2) != r(value3) |                                                 |
+|   F    |   Special   |    Performs operation defined in value1     | See [suboperations](instructions#suboperations) |
 
 ### Suboperations
 | Subopcode | Instruction |                                   Operation                                   |
