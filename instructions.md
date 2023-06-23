@@ -56,13 +56,13 @@ Instruction in form:
 
 ## Memory instructions
 Instruction in form:
-| Opcode | Target register (t) | Address register (addr) | Offset value (off) |
-| :----: | :-----------------: | :---------------------: | :----------------: |
+| Opcode | Offset (o) | Target (t) | Address (a) |
+| :----: | :--------: | :--------: | :---------: |
 
-| Opcode | Instruction |        Operation        |       Notes        |
-| :----: | :---------: | :---------------------: | :----------------: |
-|   B    |  LoadWord   | Loads addr + off into t | Addresses in words |
-|   C    |  SaveWord   | Saves t into addr + off | Addresses in words |
+| Opcode | Instruction |          Operation          |       Notes        |
+| :----: | :---------: | :-------------------------: | :----------------: |
+|   B    |  LoadWord   | Loads M(r(a) + o) into r(t) | Addresses in words |
+|   C    |  SaveWord   | Saves r(t) into M(r(a) + o) | Addresses in words |
 
 ## Special instructions
 Instruction in form:
@@ -72,7 +72,7 @@ Instruction in form:
 | Opcode | Instruction |                  Operation                  |                      Notes                      |
 | :----: | :---------: | :-----------------------------------------: | :---------------------------------------------: |
 |   D    |   SetPcIf   | rPC set to value1 if r(value2) == r(value3) |                                                 |
-|   E    | SetPcIfNot  | rPC set to value1 if r(value2) != r(value3) |                                                 |
+|   E    |   Unused    |                                             |                                                 |
 |   F    |   Special   |    Performs operation defined in value1     | See [suboperations](instructions#suboperations) |
 
 ### Suboperations
